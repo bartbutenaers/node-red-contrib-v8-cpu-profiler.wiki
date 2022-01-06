@@ -32,7 +32,7 @@ The flow explained node-by-node:
 7. The first message is passed and enriched with data to give a 'start_profiling' command to the next node.
 
 8. The CPU profiling will be started, and is setup to run for e.g. 10 seconds.  You will need to experiment with this value, to fit your needs: 
-   + When the time interval is too long, you might end up with no complete profile in case of short CPU bursts. 
+   + When the time interval is too long, you might end up with no complete profile in case of shorter CPU bursts!
    + When the time interval is too short, the profile might not contain enough statistical information for a decent troubleshooting.
 
 9. When the CPU has been high for the entire specified time interval, we end up with a complete profile.  That profile gets a filename here.
